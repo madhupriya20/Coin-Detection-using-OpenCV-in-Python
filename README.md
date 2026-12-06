@@ -44,7 +44,7 @@ import cv2
 import numpy as np
 import matplotlib.pyplot as plt
 import os
-image_path = "coin.jpg" 
+image_path = "coin.jpeg" 
 # Load image
 image = cv2.imread(image_path)
 if image is None:
